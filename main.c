@@ -60,7 +60,7 @@ void WINAPI ServiceMain(DWORD argc, LPSTR *argv) {
     GetLocalTime(&systemTime);
 
     FILE *logFile = fopen(
-        "C:\\Users\\igorm\\Documents\\BootLog.txt",
+        "C:\\Users\\nope\\Documents\\BootLog.txt",
         "a+"
     );
 
@@ -115,7 +115,7 @@ void WINAPI ServiceMain(DWORD argc, LPSTR *argv) {
         );
 
         logFile = fopen(
-            "C:\\Users\\igorm\\Documents\\BootLog.txt",
+            "C:\\Users\\nope\\Documents\\BootLog.txt",
             "a+"
         );
 
@@ -171,7 +171,7 @@ void WINAPI ServiceMain(DWORD argc, LPSTR *argv) {
         EvtClose(eventSubscription);
 
     logFile = fopen(
-        "C:\\Users\\igorm\\Documents\\BootLog.txt",
+        "C:\\Users\\nope\\Documents\\BootLog.txt",
         "a+"
     );
 
@@ -262,7 +262,7 @@ DWORD WINAPI EventCallback(
     GetLocalTime(&systemTime);
 
     FILE *logFile = fopen(
-        "C:\\Users\\igorm\\Documents\\BootLog.txt",
+        "C:\\Users\\nope\\Documents\\BootLog.txt",
         "a+"
     );
 
